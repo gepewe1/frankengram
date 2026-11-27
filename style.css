@@ -1,0 +1,495 @@
+/* ============================================================
+   FRANKENGRAM — The Monster Telegraph
+   Style Sheet — Victorian laboratory / Frankenstein theme
+   ============================================================ */
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #39ff14;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 0 0 2rem 0;
+  /* Subtle scanline texture */
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.15) 2px,
+      rgba(0, 0, 0, 0.15) 4px
+    );
+}
+
+/* ---- Keyframes ---- */
+
+@keyframes flicker {
+  0%   { opacity: 1; }
+  5%   { opacity: 0.85; }
+  10%  { opacity: 1; }
+  15%  { opacity: 0.9; }
+  20%  { opacity: 1; }
+  50%  { opacity: 0.95; }
+  55%  { opacity: 0.7; }
+  60%  { opacity: 1; }
+  80%  { opacity: 0.9; }
+  85%  { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes flicker-fast {
+  0%   { opacity: 1;    text-shadow: 0 0 8px #39ff14, 0 0 20px #39ff14; }
+  10%  { opacity: 0.8;  text-shadow: 0 0 4px #39ff14; }
+  20%  { opacity: 1;    text-shadow: 0 0 12px #39ff14, 0 0 30px #39ff14; }
+  40%  { opacity: 0.9;  text-shadow: 0 0 6px #39ff14; }
+  60%  { opacity: 1;    text-shadow: 0 0 10px #39ff14, 0 0 25px #39ff14; }
+  75%  { opacity: 0.75; text-shadow: none; }
+  100% { opacity: 1;    text-shadow: 0 0 8px #39ff14, 0 0 20px #39ff14; }
+}
+
+@keyframes amber-pulse {
+  0%   { box-shadow: 0 0 10px #ffb300, 0 0 25px #ffb300, 0 0 50px #ff8c00; text-shadow: 0 0 10px #ffb300, 0 0 25px #ffb300; }
+  50%  { box-shadow: 0 0 20px #ffb300, 0 0 50px #ffb300, 0 0 100px #ff8c00; text-shadow: 0 0 20px #ffb300, 0 0 40px #ffb300; }
+  100% { box-shadow: 0 0 10px #ffb300, 0 0 25px #ffb300, 0 0 50px #ff8c00; text-shadow: 0 0 10px #ffb300, 0 0 25px #ffb300; }
+}
+
+@keyframes lightning-strike {
+  0%, 90%, 100% { opacity: 1; }
+  92%            { opacity: 0.1; }
+  94%            { opacity: 1; }
+  96%            { opacity: 0.3; }
+  98%            { opacity: 1; }
+}
+
+/* ---- Header ---- */
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+  border-bottom: 1px solid #39ff14;
+  margin-bottom: 1.5rem;
+}
+
+.title-flash {
+  font-size: 2.4rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #39ff14;
+  text-shadow: 0 0 8px #39ff14, 0 0 20px #39ff14;
+  animation: flicker-fast 4s infinite, lightning-strike 8s infinite;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #ffb300;
+  letter-spacing: 0.1em;
+  margin-top: 0.4rem;
+  text-shadow: 0 0 6px #ffb300;
+  animation: flicker 6s infinite;
+}
+
+.subtitle-small {
+  font-size: 0.75rem;
+  color: #666;
+  letter-spacing: 0.05em;
+  margin-top: 0.4rem;
+}
+
+/* ---- Main layout ---- */
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* ---- Panels ---- */
+
+.panel {
+  background: #111;
+  border: 1px solid #39ff14;
+  border-radius: 2px;
+  padding: 1rem 1.2rem;
+  box-shadow: inset 0 0 12px rgba(57, 255, 20, 0.04), 0 0 6px rgba(57, 255, 20, 0.1);
+}
+
+.panel-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: #ffb300;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  text-shadow: 0 0 4px #ffb300;
+  border-bottom: 1px solid #222;
+  padding-bottom: 0.4rem;
+}
+
+/* ---- Message Input ---- */
+
+.input-row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+#message {
+  flex: 1;
+  background: #0a0a0a;
+  border: 1px solid #39ff14;
+  color: #39ff14;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1rem;
+  padding: 0.5rem 0.8rem;
+  outline: none;
+  letter-spacing: 0.08em;
+  caret-color: #ffb300;
+  box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.08);
+  width: 100%;
+}
+
+#message:focus {
+  border-color: #ffb300;
+  box-shadow: inset 0 0 8px rgba(255, 179, 0, 0.1), 0 0 8px rgba(255, 179, 0, 0.3);
+}
+
+#message::placeholder {
+  color: #333;
+}
+
+/* ---- Controls Row ---- */
+
+.controls-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* ---- Lamp ---- */
+
+#lamp {
+  font-size: 3rem;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: #0d0d0d;
+  color: #333;
+  flex-shrink: 0;
+  transition: color 0.05s, box-shadow 0.05s, border-color 0.05s;
+  text-shadow: none;
+}
+
+#lamp.active {
+  color: #ffb300;
+  border-color: #ffb300;
+  animation: amber-pulse 0.3s infinite;
+}
+
+/* ---- Buttons ---- */
+
+.button-group {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+button {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #0a0a0a;
+  color: #39ff14;
+  border: 1px solid #39ff14;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background 0.15s, box-shadow 0.15s, color 0.15s;
+}
+
+button:hover {
+  background: #0f1f0a;
+  box-shadow: 0 0 8px rgba(57, 255, 20, 0.5);
+}
+
+button:active {
+  background: #1a3a0a;
+  box-shadow: 0 0 14px rgba(57, 255, 20, 0.7);
+}
+
+#btn-transmit {
+  color: #ffb300;
+  border-color: #ffb300;
+}
+
+#btn-transmit:hover {
+  background: #1a1000;
+  box-shadow: 0 0 8px rgba(255, 179, 0, 0.5);
+}
+
+#btn-stop {
+  color: #ff3333;
+  border-color: #ff3333;
+}
+
+#btn-stop:hover {
+  background: #1a0000;
+  box-shadow: 0 0 8px rgba(255, 51, 51, 0.5);
+}
+
+#btn-speak {
+  color: #cc44ff;
+  border-color: #cc44ff;
+}
+
+#btn-speak:hover {
+  background: #0f001a;
+  box-shadow: 0 0 8px rgba(204, 68, 255, 0.5);
+}
+
+#btn-key {
+  font-size: 1.1rem;
+  padding: 0.7rem 1.4rem;
+  color: #ffb300;
+  border-color: #ffb300;
+  border-width: 2px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#btn-key:active {
+  background: #2a1800;
+  box-shadow: 0 0 20px rgba(255, 179, 0, 0.8);
+}
+
+/* ---- Speed Slider ---- */
+
+.speed-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.speed-group label {
+  color: #39ff14;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+}
+
+#speed {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 140px;
+  height: 4px;
+  background: #222;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+#speed::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #ffb300;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #ffb300;
+}
+
+#speed::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #ffb300;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #ffb300;
+  cursor: pointer;
+}
+
+#speed-label {
+  color: #ffb300;
+  min-width: 90px;
+  font-size: 0.8rem;
+}
+
+/* ---- Canvas Waveform ---- */
+
+#waveform {
+  display: block;
+  background: #050505;
+  border: 1px solid #1a3a1a;
+  width: 100%;
+  max-width: 800px;
+  height: 120px;
+  box-shadow: inset 0 0 16px rgba(57, 255, 20, 0.05);
+}
+
+/* ---- Morse Output ---- */
+
+#morse-output {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1rem;
+  color: #39ff14;
+  letter-spacing: 0.12em;
+  white-space: pre-wrap;
+  word-break: break-all;
+  min-height: 2.5rem;
+  line-height: 1.8;
+  text-shadow: 0 0 4px rgba(57, 255, 20, 0.4);
+}
+
+/* ---- Baudot Paper Tape Panel ---- */
+
+.tape-track {
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+}
+
+#tape-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0.6rem 0;
+  min-height: 60px;
+}
+
+/* Each Tape_Group (5-bit codepoint block) */
+.tape-group {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: #d4b483;      /* paper-tape buff/tan colour */
+  border: 1px solid #a07040;
+  border-radius: 3px;
+  padding: 4px 5px;
+  font-size: 0.6rem;
+  color: #3a2000;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.05em;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+  position: relative;
+  min-width: 28px;
+}
+
+/* The five hole rows */
+.tape-holes {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tape-hole {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3a2000;        /* unpunched: dark circle (paper) */
+  border: 1px solid #7a4a10;
+}
+
+.tape-hole.punched {
+  background: #0a0a0a;        /* punched: dark hole through the tape */
+  border: 1px solid #555;
+  box-shadow: inset 0 0 2px rgba(0,0,0,0.9);
+}
+
+/* Bits label beneath the holes */
+.tape-bits {
+  font-size: 0.55rem;
+  color: #5a3a10;
+  letter-spacing: 0.03em;
+  margin-top: 1px;
+}
+
+/* ---- Hand Key Section ---- */
+
+.hint {
+  font-size: 0.75rem;
+  color: #555;
+  margin-bottom: 0.6rem;
+}
+
+.key-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+#key-output {
+  flex: 1;
+  min-height: 2.5rem;
+  background: #060606;
+  border: 1px solid #333;
+  border-radius: 2px;
+  padding: 0.5rem 0.8rem;
+  font-size: 1rem;
+  color: #ffb300;
+  letter-spacing: 0.1em;
+  word-break: break-all;
+  text-shadow: 0 0 4px rgba(255, 179, 0, 0.5);
+}
+
+/* ---- Footer ---- */
+
+footer {
+  text-align: center;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #1a1a1a;
+}
+
+.footer-text {
+  font-size: 0.75rem;
+  color: #333;
+  letter-spacing: 0.15em;
+  animation: flicker 10s infinite;
+}
+
+/* ---- Scrollbar (Webkit) ---- */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #39ff14;
+}
+
+/* ---- Selection highlight ---- */
+
+::selection {
+  background: #39ff14;
+  color: #000;
+}

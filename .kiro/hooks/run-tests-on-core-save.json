@@ -1,0 +1,14 @@
+﻿{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "run-tests-on-core-save",
+      "trigger": "PostFileSave",
+      "matcher": "core\\.js$",
+      "action": {
+        "type": "command",
+        "command": "cd \"d:\\FRANKEGRAM\" && node test.mjs && echo \"✅ All tests pass\" || echo \"❌ Tests failed\""
+      }
+    }
+  ]
+}

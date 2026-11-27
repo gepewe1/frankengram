@@ -1,0 +1,419 @@
+{
+  "pbtResults": {
+    "1.2 Write property test for Morse round-trip (Property 1)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631297907
+    },
+    "1.3 Write property test for whitespace-only Morse input (Property 2)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631319081
+    },
+    "2.3 Write property test for tape group format (Property 4)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631702804
+    },
+    "2.2 Write property test for Baudot round-trip (Property 3)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631708844
+    },
+    "3.2 Write property test for plan duration equals sum (Property 5)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631852281
+    },
+    "3.4 Write property test for valid event types (Property 7)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631853616
+    },
+    "3.3 Write property test for duration linear scaling (Property 6)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795631854741
+    }
+  },
+  "executionHistory": {
+    "1.1 Implement UMD wrapper and Morse encoding/decoding": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631018195
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631035513
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631165836
+      }
+    ],
+    "1.2 Write property test for Morse round-trip (Property 1)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631020288
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631171360
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631331608
+      }
+    ],
+    "1.3 Write property test for whitespace-only Morse input (Property 2)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631020532
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631176756
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631337602
+      }
+    ],
+    "2.1 Implement ITA2 tables and encoding/decoding functions": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631020929
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631182224
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631343651
+      }
+    ],
+    "2.2 Write property test for Baudot round-trip (Property 3)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631021297
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631349435
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631738549
+      }
+    ],
+    "2.3 Write property test for tape group format (Property 4)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631021489
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631355208
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631744146
+      }
+    ],
+    "3.1 Implement signalPlan and planDurationMs": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631021651
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631360765
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631750201
+      }
+    ],
+    "3.2 Write property test for plan duration equals sum (Property 5)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631021815
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631755943
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631868058
+      }
+    ],
+    "3.3 Write property test for duration linear scaling (Property 6)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631022005
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631761662
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631874921
+      }
+    ],
+    "3.4 Write property test for valid event types (Property 7)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631022181
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631767349
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631880928
+      }
+    ],
+    "4. Checkpoint — Verify core logic": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631022763
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631887679
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632231062
+      }
+    ],
+    "5.1 Create `test.mjs` at workspace root with the custom runner": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631023029
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632236966
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632284324
+      }
+    ],
+    "5.2 Add all required assertion tests": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631023454
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632290147
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632336805
+      }
+    ],
+    "6. Checkpoint — Run test suite": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631023625
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632342851
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632380811
+      }
+    ],
+    "7. Create static HTML shell and CSS theme": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631023780
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632386843
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632503004
+      }
+    ],
+    "8. Implement app.js — live encoding display and canvas waveform": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631023942
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632510199
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632621048
+      }
+    ],
+    "9. Implement Transmitter (lamp, sounder, TRANSMIT/STOP)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631024161
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632515921
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632626861
+      }
+    ],
+    "10. Implement Hand Telegraph Key": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631024310
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632521595
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632632555
+      }
+    ],
+    "11. Implement Speech Synthesis wrapper and SPEAK button": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631024478
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632526091
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632638521
+      }
+    ],
+    "12. Add README.md and LICENSE": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631024643
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632644306
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632695802
+      }
+    ],
+    "13. Final checkpoint — Full integration check": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631024810
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795633320714
+      },
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795633379095
+      }
+    ],
+    "1. Create UMD core module skeleton and Morse encoder": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631337859
+      }
+    ],
+    "2. Implement Baudot ITA2 encoder/decoder": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631744584
+      }
+    ],
+    "3. Implement Signal Planner and planDurationMs": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795631881554
+      }
+    ],
+    "5. Write test suite (test.mjs)": [
+      {
+        "executionId": "d939df45-f0b6-4e14-890e-7feb26d28356",
+        "chatSessionId": "sess_df2a4064-84d4-4216-8c30-92a3011d430c",
+        "timestamp": 1795632337093
+      }
+    ]
+  }
+}

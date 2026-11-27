@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚡ FRANKENGRAM ⚡ — The Monster Telegraph</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="title-flash">⚡ FRANKENGRAM ⚡</h1>
+    <p class="subtitle">— The Monster Telegraph —</p>
+    <p class="subtitle-small">Stitching together MORSE (1844) · BAUDOT ITA2 (1870s) · MODERN BROWSER APIs</p>
+  </header>
+
+  <main>
+
+    <!-- MESSAGE INPUT PANEL -->
+    <section class="panel" id="panel-input">
+      <h2 class="panel-label">▸ MESSAGE INPUT</h2>
+      <div class="input-row">
+        <input id="message" type="text" value="IT IS ALIVE" autocomplete="off" spellcheck="false" placeholder="ENTER YOUR MESSAGE…">
+      </div>
+    </section>
+
+    <!-- LAMP + CONTROLS PANEL -->
+    <section class="panel" id="panel-controls">
+      <h2 class="panel-label">▸ TRANSMITTER CONTROLS</h2>
+      <div class="controls-row">
+        <div id="lamp">⚡</div>
+        <div class="button-group">
+          <button id="btn-transmit">▶ TRANSMIT</button>
+          <button id="btn-stop" style="display:none">■ STOP</button>
+          <button id="btn-speak">☠ SPEAK</button>
+        </div>
+        <div class="speed-group">
+          <label for="speed">SPEED</label>
+          <input type="range" id="speed" min="50" max="500" value="100">
+          <span id="speed-label">100 ms/unit</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVEFORM PANEL -->
+    <section class="panel" id="panel-waveform">
+      <h2 class="panel-label">▸ SIGNAL WAVEFORM</h2>
+      <canvas id="waveform" width="800" height="120"></canvas>
+    </section>
+
+    <!-- MORSE OUTPUT PANEL -->
+    <section class="panel" id="panel-morse">
+      <h2 class="panel-label">▸ MORSE ENCODING</h2>
+      <pre id="morse-output"></pre>
+    </section>
+
+    <!-- BAUDOT PAPER TAPE PANEL -->
+    <section class="panel" id="panel-tape">
+      <h2 class="panel-label">▸ BAUDOT ITA2 PAPER TAPE</h2>
+      <div class="tape-track">
+        <div id="tape-panel"></div>
+      </div>
+    </section>
+
+    <!-- HAND KEY PANEL -->
+    <section class="panel" id="panel-key">
+      <h2 class="panel-label">▸ HAND TELEGRAPH KEY</h2>
+      <p class="hint">Hold the KEY button or hold SPACE to transmit manually.</p>
+      <div class="key-row">
+        <button id="btn-key">⚙ KEY</button>
+        <div id="key-output"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-text">⚡ FRANKENGRAM — IT IS ALIVE ⚡</p>
+  </footer>
+
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
